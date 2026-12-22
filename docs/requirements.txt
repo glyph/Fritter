@@ -48,7 +48,7 @@ lunr==0.7.0.post1
     # via pydoctor
 markupsafe==3.0.2
     # via jinja2
-msgpack==1.1.0
+msgpack==1.2.3
     # via cachecontrol
 packaging==25.0
     # via sphinx
